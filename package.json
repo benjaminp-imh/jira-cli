@@ -1,0 +1,31 @@
+{
+  "name": "jira-cli",
+  "version": "1.0.0",
+  "description": "A powerful command-line tool for interacting with Jira using OAuth 2.0 service account credentials",
+  "main": "jira-cli.js",
+  "bin": {
+    "jira": "./jira-cli.js"
+  },
+  "scripts": {
+    "jira": "node jira-cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "jira",
+    "cli",
+    "atlassian",
+    "oauth",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "form-data": "^4.0.0",
+    "fs-extra": "^11.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
